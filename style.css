@@ -1,0 +1,271 @@
+ * {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins",sans-serif;
+        }
+
+        header {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/netflix-background-image.jpg');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 600px;
+            color: white;
+
+        }
+
+        .logopart {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 50px;
+            padding-right: 100px;
+
+
+        }
+
+        .logopart img {
+            height: 100px;
+            width: 200px;
+        }
+        .value{
+            column-gap: 80px;
+        }
+
+        .value select {
+            padding: 10px 20px;
+            background: none;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .value button {
+            padding: 10px 20px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            
+        }
+        .value button a{
+            text-decoration: none;
+            color:white;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            top: 100px;
+
+        }
+
+        .content h1 {
+            font-size: 50px;
+        }
+
+        .content h4 {
+            font-size: 15px;
+        }
+
+        .email {
+            display: flex;
+            justify-content: center;
+            position: relative;
+            top: 130px;
+            column-gap: 15px;
+        }
+
+        .email input {
+            padding: 10px 20px;
+            width: 380px;
+            border-radius: 5px;
+            background: none;
+            border: 1px solid white;
+            color:white;
+        }
+
+        .email button {
+            padding: 10px 20px;
+            color: white;
+            background-color: red;
+            border: none;
+            border-radius: 5px;
+            
+        }
+
+        .page1 {
+
+            background-color: black;
+            height: 1600px;
+            color: white;
+            padding: 30px;
+        }
+
+        .img {
+            display: flex;
+            gap: 50px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .img img {
+            height: 210px;
+            width: 180px;
+            border-radius: 20px;
+            transition: .5s linear;
+            position: relative;
+            top: 20px;
+        }
+
+        .img img:hover {
+            transform: translateY(-10px);
+        }
+
+        .conth {
+            position: relative;
+            top: 100px;
+        }
+
+        .morecont {
+            position: relative;
+            top: 150px;
+            left: 40px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .morecont .cont {
+            background: linear-gradient(to right, navy, rgb(227, 50, 80));
+            height: 150px;
+            width: 400px;
+            padding: 20px;
+            border-radius: 20px;
+            transition: .5s linear;
+        }
+        .morecont .cont:hover{
+            transform: scale(1.1);
+        }
+        .ch{
+            position: relative;
+            top: 200px;
+        }
+        .c1{
+            position: relative;
+            top: 250px;
+        }
+        .one{
+            position: relative;
+            top: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+    
+        }
+        .one input {
+            padding: 10px 15px;
+            width: 380px;
+            background: none;
+            border: 1px solid white;
+            border-radius: 5px;
+            color:white;
+        }
+
+        .one button {
+            padding: 10px 40px;
+            color: white;
+            background-color: red;
+            border: none;
+            outline: none;
+            border-radius: 5px;
+        }
+        .p{
+            position: relative;
+            top: 250px;
+        }
+        .contact{
+            position: relative;
+            top: 300px;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+        }
+        .contact p{
+            text-decoration: underline;
+        }
+        @media screen and (min-width:300px) and (max-width:480px){
+            .logopart .value{
+                display: flex;
+                column-gap: 10px;
+            
+            }
+            .logopart .value select{
+                position: relative;
+                left: 80px;
+                
+                padding: 0px 10px;
+                
+            }
+             .logopart .value button{
+                position: relative;
+                left: 80px;
+            
+                padding: 7px 20px;
+                font-size: 15px;
+            }
+            .logopart{
+                padding-left: 20px;
+            }
+            .logopart img{
+                height:60px;
+                
+                width:100px;
+            }
+            .content h1{
+                font-size:35px;
+            }
+            .content h4{
+                font-size: 10px;
+            }
+            .email{
+                display:flex;
+                flex-direction: column;
+                align-items: center;
+                row-gap: 10px;
+                
+            }
+            .email input{
+                width:300px
+            }
+            .email button {
+                width:140px;
+            }
+            .img{
+                gap:20px
+            }
+            .img img{
+                height:150px;
+                width: 120px;
+            }
+            .morecont{
+                grid-template-columns: repeat(1,minmax(250px,1fr));
+                left:10px;
+            }
+            .morecont .cont{
+                width:300px;
+            }
+            .page1{
+                height: 2000px;
+            }
+            .one div{
+                display: flex;
+                flex-direction: row;
+               column-gap:10px
+            }
+            .one input{
+                width:200px;
+            }
+        }
